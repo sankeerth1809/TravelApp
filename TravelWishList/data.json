@@ -1,0 +1,304 @@
+[
+  {
+    "id": "1",
+    "destination": "Paris, France",
+    "date": "2026-05-10",
+    "budget": 2000,
+    "notes": "Visit Eiffel Tower and Louvre Museum"
+  },
+  {
+    "id": "2",
+    "destination": "Kyoto, Japan",
+    "date": "2026-04-15",
+    "budget": 2500,
+    "notes": "Cherry blossom season"
+  },
+  {
+    "id": "3",
+    "destination": "New York, USA",
+    "date": "2025-12-20",
+    "budget": 1800,
+    "notes": "Christmas in NYC"
+  },
+  {
+    "id": "4",
+    "destination": "Cape Town, South Africa",
+    "date": "2026-02-01",
+    "budget": 2200,
+    "notes": "Safari and Table Mountain"
+  },
+  {
+    "id": "5",
+    "destination": "Barcelona, Spain",
+    "budget": 1600
+  },
+  {
+    "id": "6",
+    "destination": "Reykjavik, Iceland",
+    "date": "2026-11-05",
+    "budget": 3000,
+    "notes": "See Northern Lights"
+  },
+  {
+    "id": "7",
+    "destination": "Rome, Italy",
+    "budget": 1700
+  },
+  {
+    "id": "8",
+    "destination": "Sydney, Australia",
+    "date": "2026-03-10",
+    "budget": 3500,
+    "notes": "Bondi Beach and Opera House"
+  },
+  {
+    "id": "9",
+    "destination": "Machu Picchu, Peru",
+    "date": "2026-08-15",
+    "budget": 2800
+  },
+  {
+    "id": "10",
+    "destination": "Cairo, Egypt",
+    "budget": 1900,
+    "notes": "Visit the pyramids"
+  },
+  {
+    "id": "11",
+    "destination": "Bangkok, Thailand",
+    "date": "2026-01-10",
+    "budget": 1300,
+    "notes": "Street food and temples"
+  },
+  {
+    "id": "12",
+    "destination": "Amsterdam, Netherlands",
+    "budget": 1600,
+    "notes": "Bike tours and canals"
+  },
+  {
+    "id": "13",
+    "destination": "Vancouver, Canada",
+    "date": "2025-10-10",
+    "budget": 2100
+  },
+  {
+    "id": "14",
+    "destination": "Lisbon, Portugal",
+    "date": "2026-06-20",
+    "budget": 1500
+  },
+  {
+    "id": "15",
+    "destination": "Bali, Indonesia",
+    "budget": 1800,
+    "notes": "Surf and yoga retreat"
+  },
+  {
+    "id": "16",
+    "destination": "Athens, Greece",
+    "date": "2026-07-01",
+    "budget": 1700,
+    "notes": "Historical ruins and beaches"
+  },
+  {
+    "id": "17",
+    "destination": "Buenos Aires, Argentina",
+    "budget": 2000
+  },
+  {
+    "id": "18",
+    "destination": "Berlin, Germany",
+    "date": "2026-09-10",
+    "budget": 1600,
+    "notes": "Museums and nightlife"
+  },
+  {
+    "id": "19",
+    "destination": "Dubai, UAE",
+    "budget": 3000,
+    "notes": "Luxury shopping and desert safari"
+  },
+  {
+    "id": "20",
+    "destination": "Hanoi, Vietnam",
+    "date": "2026-12-01",
+    "budget": 1200
+  },
+  {
+    "id": "21",
+    "destination": "Istanbul, Turkey",
+    "budget": 1400,
+    "notes": "Bazaar and Bosphorus tour"
+  },
+  {
+    "id": "22",
+    "destination": "Prague, Czech Republic",
+    "budget": 1300
+  },
+  {
+    "id": "23",
+    "destination": "Auckland, New Zealand",
+    "date": "2026-03-20",
+    "budget": 3200,
+    "notes": "Hiking and Hobbiton"
+  },
+  {
+    "id": "24",
+    "destination": "Havana, Cuba",
+    "budget": 1100,
+    "notes": "Classic cars and beaches"
+  },
+  {
+    "id": "25",
+    "destination": "Oslo, Norway",
+    "date": "2026-01-25",
+    "budget": 2700
+  },
+  {
+    "id": "26",
+    "destination": "Venice, Italy",
+    "budget": 1900,
+    "notes": "Gondola ride and canals"
+  },
+  {
+    "id": "27",
+    "destination": "San Francisco, USA",
+    "budget": 2100
+  },
+  {
+    "id": "28",
+    "destination": "Kuala Lumpur, Malaysia",
+    "date": "2026-04-10",
+    "budget": 1400
+  },
+  {
+    "id": "29",
+    "destination": "Zurich, Switzerland",
+    "budget": 2800,
+    "notes": "Alps and fondue"
+  },
+  {
+    "id": "30",
+    "destination": "Petra, Jordan",
+    "budget": 2500,
+    "notes": "Visit the rock city"
+  },
+  {
+    "id": "31",
+    "destination": "Helsinki, Finland",
+    "date": "2026-02-14",
+    "budget": 2600
+  },
+  {
+    "id": "32",
+    "destination": "Dubrovnik, Croatia",
+    "budget": 1700
+  },
+  {
+    "id": "33",
+    "destination": "Edinburgh, Scotland",
+    "date": "2026-08-01",
+    "budget": 1900,
+    "notes": "Fringe Festival trip"
+  },
+  {
+    "id": "34",
+    "destination": "Seoul, South Korea",
+    "budget": 2200,
+    "notes": "K-pop tour and street food"
+  },
+  {
+    "id": "35",
+    "destination": "Mumbai, India",
+    "budget": 1200
+  },
+  {
+    "id": "36",
+    "destination": "Mexico City, Mexico",
+    "date": "2026-10-31",
+    "budget": 1500,
+    "notes": "Day of the Dead celebration"
+  },
+  {
+    "id": "37",
+    "destination": "Lima, Peru",
+    "budget": 1800
+  },
+  {
+    "id": "38",
+    "destination": "Vienna, Austria",
+    "date": "2026-05-25",
+    "budget": 1600,
+    "notes": "Classical music and art"
+  },
+  {
+    "id": "39",
+    "destination": "Manila, Philippines",
+    "budget": 1400
+  },
+  {
+    "id": "40",
+    "destination": "Beijing, China",
+    "date": "2026-09-01",
+    "budget": 2300,
+    "notes": "Great Wall and Forbidden City"
+  },
+  {
+    "id": "41",
+    "destination": "Zagreb, Croatia",
+    "budget": 1500
+  },
+  {
+    "id": "42",
+    "destination": "Santiago, Chile",
+    "date": "2026-06-10",
+    "budget": 2000
+  },
+  {
+    "id": "43",
+    "destination": "Tallinn, Estonia",
+    "budget": 1300,
+    "notes": "Old Town and tech hub"
+  },
+  {
+    "id": "44",
+    "destination": "Colombo, Sri Lanka",
+    "budget": 1100
+  },
+  {
+    "id": "45",
+    "destination": "Warsaw, Poland",
+    "budget": 1200
+  },
+  {
+    "id": "46",
+    "destination": "Doha, Qatar",
+    "budget": 2600,
+    "notes": "Modern architecture"
+  },
+  {
+    "id": "47",
+    "destination": "Riga, Latvia",
+    "date": "2026-07-15",
+    "budget": 1250
+  },
+  {
+    "id": "48",
+    "destination": "Bruges, Belgium",
+    "budget": 1500,
+    "notes": "Medieval town and waffles"
+  },
+  {
+    "id": "49",
+    "destination": "Ljubljana, Slovenia",
+    "budget": 1400
+  },
+  {
+    "id": "50",
+    "destination": "Banff, Canada",
+    "date": "2026-01-15",
+    "budget": 2100,
+    "notes": "Ski trip and lakeside views"
+  }
+]

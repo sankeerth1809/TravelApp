@@ -1,0 +1,113 @@
+{
+  "wishes": [
+    {
+      "id": "1758522891077",
+      "destination": "KAnyakumari",
+      "date": "2025-09-22",
+      "budget": 2900,
+      "notes": "Sunrise",
+      "status": "completed"
+    },
+    {
+      "id": "1758619217879",
+      "destination": "Goa",
+      "date": "2025-09-22",
+      "budget": 5000,
+      "notes": "Beach trip",
+      "status": "completed",
+      "userId": "1758618888810"
+    },
+    {
+      "id": "1758630082087",
+      "destination": "Lulu Mall",
+      "date": "2025-09-22",
+      "budget": 100,
+      "notes": "Thera Para",
+      "status": "pending",
+      "userId": "1758630044794"
+    },
+    {
+      "id": "1758630162521",
+      "destination": "Lulu Mall",
+      "date": "2025-09-23",
+      "budget": 200,
+      "notes": "Date with Roshna",
+      "status": "pending",
+      "userId": "1758630134740"
+    },
+    {
+      "id": "1758693020267",
+      "destination": "Pondicherry",
+      "date": "2026-02-23",
+      "budget": 4000,
+      "status": "pending",
+      "userId": "1758630134740"
+    },
+    {
+      "id": "1758708551581",
+      "destination": "Thanjavur",
+      "date": "2025-09-16",
+      "budget": 3000,
+      "status": "pending",
+      "userId": "1758630134740"
+    },
+    {
+      "id": "1758882670158",
+      "destination": "wd",
+      "date": "2025-09-09",
+      "budget": 23,
+      "status": "completed",
+      "userId": "1758882618366"
+    }
+  ],
+  "users": [
+    {
+      "id": "1",
+      "name": "user1",
+      "email": "user1@example.com",
+      "passwordHash": "<hash>"
+    },
+    {
+      "id": "1758618888810",
+      "name": "Joe",
+      "email": "joe@example.com",
+      "passwordHash": "$2b$10$DnKB7BchjbvoZnkGdW8GPOu1HbzL9VzXt6Gd1.3pai6RHIqc6JvNa"
+    },
+    {
+      "id": "1758630044794",
+      "name": "Roshna",
+      "email": "roshnakr@gmail.com",
+      "passwordHash": "$2b$10$1KJKjHVpQq9jAuOOWCoetO2U2wDr2hDBmSpziKvh.Dvy0fa54mG5i"
+    },
+    {
+      "id": "1758630134740",
+      "name": "Sankeerth K Vinesh",
+      "email": "sankeerth1809@gmail.com",
+      "passwordHash": "$2b$10$r9eow2B.e5ldtQNHItu8JO3nIPy5TWp.TCSlM3yUJuQ8LyVBRaKee"
+    },
+    {
+      "id": "1758882618366",
+      "name": "Demo1",
+      "email": "demo1@mail.com",
+      "passwordHash": "$2b$10$nKKDpN6fs/pLdIsDWNAZyu3CNeR5EE7EqpgGYlxq8UTFcf5UzpqDy"
+    },
+    {
+      "id": "1758882710041",
+      "name": "demo2",
+      "email": "demo2@mail.com",
+      "passwordHash": "$2b$10$YeF/k9C30PTSxWIohnvlleL07VYh8BlYutOSU2fbNXhE8I5p30tn."
+    },
+    {
+      "id": "1758882756942",
+      "name": "demo3",
+      "email": "demo3@mail.com",
+      "passwordHash": "$2b$10$SLvEpy6vf2BPgDfaL3F5Oux03DWDHqVUD0Tkn48Vkl68NZVnNgIlS"
+    },
+    {
+      "id": "1758882994180",
+      "name": "demo4",
+      "email": "demo4@mail.com",
+      "passwordHash": "$2b$10$yR9Pq.xKFsbeoOm.92FereQzU9ymbCIWDNbmFPKthTFz20JaX.NQC"
+    }
+  ]
+}

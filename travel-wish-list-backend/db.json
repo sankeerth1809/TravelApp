@@ -1,0 +1,21 @@
+{
+  "users": [
+    {
+      "id": "77fb3c70-2645-4cb1-8a4c-4193bd842271",
+      "name": "Sankeerth",
+      "email": "sankeerth@example.com",
+      "password": "$2b$10$pwVicmM2vPrZZF1TXLr1PO3SwdE1X3n2nsmHgqA9HX2J/1Cpo1QHO"
+    }
+  ],
+  "wishes": [],
+  "completed": [
+    {
+      "id": "b6589452-3b40-457a-9e47-46db4b674e74",
+      "userId": "aafca13e-441e-4b61-a52d-ac06056e2c28",
+      "destination": "Paris",
+      "date": "2025-12-25",
+      "budget": 50000,
+      "notes": "Eiffel Tower visit"
+    }
+  ]
+}
